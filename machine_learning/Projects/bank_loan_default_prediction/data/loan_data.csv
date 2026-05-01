@@ -1,0 +1,12 @@
+CustomerID,Age,Income,CreditScore,LoanAmount,LoanTerm,EmploymentStatus,Default
+C001,25,30000,620,5000,36,Employed,1
+C002,45,80000,750,20000,60,Employed,0
+C003,35,,680,15000,48,Self-employed,0
+C004,29,40000,610,7000,24,Unemployed,1
+C005,52,90000,780,25000,72,Employed,0
+C006,41,NaN,690,12000,36,Self-employed,0
+C007,33,45000,640,8000,36,Employed,1
+C008,38,60000,710,15000,48,Employed,0
+C009,28,35000,600,6000,24,Unemployed,1
+C010,50,100000,800,30000,84,Employed,0
+C010,50,100000,800,30000,84,Employed,0

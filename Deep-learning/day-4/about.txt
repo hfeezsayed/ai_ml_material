@@ -1,0 +1,26 @@
+What is Overfitting?
+Model learns training data too well but performs poorly on new data.
+Think like this - Student memorizes answers, but fails in exam with new questions.
+
+2️⃣ Why Overfitting Happens (Common Reasons)
+Too complex model
+Too many epochs
+Small dataset
+No regularization
+👉 Deep learning models are powerful, so overfitting is common.
+
+
+3️⃣ Train Loss vs Validation Loss?
+Training loss measures how well a model fits the training data, while validation loss evaluates its generalization to unseen data
+Error on unseen data. Means Training loss means validation loss.
+
+4️⃣ How Do We Handle Overfitting?
+There are 3 main techniques (must remember):
+1️⃣ Early Stopping
+2️⃣ Regularization
+3️⃣ Dropout
+
+
+7️⃣ What is Dropout?
+Dropout is a regularization technique in neural networks that randomly disables a subset of neurons 
+during training to prevent overfitting and improve generalization.

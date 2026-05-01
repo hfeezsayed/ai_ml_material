@@ -1,0 +1,12 @@
+1️⃣ What is Linear Regression? (Very Simple)
+    Linear Regression is used to predict a number.
+    Examples
+    - Predict house price
+    - Predict salary
+    - Predict sales
+    - Predict marks
+
+    📈 Graph mein:
+        X-axis = Feature
+        Y-axis = Label
+        Beech mein ek best-fit straight line

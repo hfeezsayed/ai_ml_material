@@ -1,0 +1,27 @@
+Question: Explain your project in detail.
+
+“This was a classification problem where the target variable was customer churn — whether a customer leaves or stays.
+I started by loading and preparing the data using Pandas, selecting MonthlyCharges and Tenure as features, and Churn as the label.
+I split the dataset into training and testing sets using train_test_split to evaluate the model on unseen data.
+For modeling, I used Logistic Regression because it works well for binary classification and gives probability outputs.
+After training the model, I evaluated it using accuracy and confusion matrix to understand not just how many predictions were correct, but also the type of mistakes the model was making.
+I also analyzed prediction probabilities and applied a custom threshold instead of relying only on the default 0.5, because in churn prediction missing a churn customer can cause direct business loss.”
+
+❓ Why not Linear Regression?
+
+“Because Linear Regression predicts continuous values, whereas churn is a categorical outcome. Logistic Regression is more suitable for classification problems.”
+
+❓ What metrics did you use?
+
+“I used accuracy for a quick check, but relied more on the confusion matrix to understand business-critical errors.”
+
+❓ What would you improve next?
+
+“I would add more features like customer support interactions, contract type, and payment method, and also try other classifiers like Decision Trees or Random Forests.”
+
+
+PROJECT SUMMARY (RESUME LINE ✍️)
+
+You can write this exactly:
+Customer Churn Prediction:
+Built a Logistic Regression model to predict customer churn using tenure and billing features. Evaluated model performance using confusion matrix and probability-based threshold tuning to align predictions with business risk.

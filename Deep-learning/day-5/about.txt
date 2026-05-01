@@ -1,0 +1,67 @@
+1️⃣ What is an Optimizer?
+    It is an algorithm that updates a model weight, reduces loss and control how the model learns.
+Note-> Without a good Optimizer training is slow, Model may not learn properly.
+
+2️⃣ Adam Optimizer (MOST IMPORTANT)
+What is Adam?
+Adam = Adaptive Moment Estimation
+    - it adjust learning rate automatically
+    - learns faster
+    - More stable
+
+    Adam is default choice for - deep learning, transformation and LLMs
+
+Adam in pytorch
+optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
+
+
+4️⃣ Learning Rate (VERY IMPORTANT)
+Learning rate decides:
+How big a step model takes while learning
+If learning rate is:
+❌ Too high → model overshoots, loss jumps
+❌ Too low → model learns very slowly
+✅ Balanced → smooth learning
+
+
+Common values:
+0.1 → usually too high
+0.01 → okay for small models
+0.001 → safe default
+0.0001 → slow but stable
+
+
+🧠 Interview Questions from Day 5
+
+Q: Why Adam optimizer is popular?
+Because it adapts learning rate and converges faster.
+
+Q: What happens if learning rate is too high?
+Training becomes unstable and loss may increase.
+
+Q: What is vanishing gradient?
+When gradients become too small and early layers stop learning.
+
+
+
+8️⃣ Full Deep Learning Workflow (MEMORIZE THIS)
+1. Load & preprocess data
+2. Split train / validation
+3. Define model architecture
+4. Define loss function
+5. Define optimizer
+6. Train model
+7. Validate model
+8. Save trained model
+9. Load model for inference
+
+
+
+Data Collection: Gather and preprocess data 📊
+Data Split: Split data into train, validation, and test sets 🗂️
+Model Design: Choose architecture and hyperparameters 🤔
+Model Training: Train the model on training data 🏋️‍♂️
+Model Evaluation: Evaluate on validation set 📈
+Hyperparameter Tuning: Adjust hyperparameters and repeat steps 4-5 🔄
+Model Testing: Evaluate on test set for final performance 📊
+Deployment: Deploy the model in production 🚀

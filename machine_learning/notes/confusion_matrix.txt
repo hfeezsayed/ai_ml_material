@@ -1,0 +1,6 @@
+🧠 AB SAB KUCH EK LINE MEIN
+    Case	Matlab	    Impact
+    TP	Pass ko Pass	✅ Best
+    TN	Fail ko Fail	✅ Correct
+    FP	Fail ko Pass	🚨 Dangerous
+    FN	Pass ko Fail	❌ Unfair

@@ -1,0 +1,75 @@
+
+1️⃣ What is Machine Learning? (Interview + Real World)
+
+Simple definition:
+Machine Learning is a way to make computers learn patterns from data and make predictions or decisions without being explicitly programmed.
+Real-world example:
+Netflix → movie recommendations
+Bank → loan approval
+Amazon → product suggestions
+
+👉 Rule-based system fail hota hai jab data dynamic ho
+👉 ML data se seekhta hai
+
+2️⃣ Types of Machine Learning
+🔹 Supervised Learning
+    Supervised learning is a type of machine learning that trains algorithms on labeled data.
+    (Means - We already know ex- House Price, Pass/Fail and salary prediction)
+    Examples - Image Recognition, Spam Filters, Stock Market Prediction
+    Algorithms - Linear Regression, Logistic Regression and Decision Tree
+
+🔹 Unsupervised Learning
+    Unsupervised learning is a branch of artificial intelligence (AI) and machine learning (ML) that 
+    teaches models to identify patterns, structures, and relationships in data without human supervision.
+    Examples - Customer segmentation, Grouping similar users
+    algorithms - K-Means, Hierarchical Clustering, DBSCAN
+    Real World App - Customer Segmentation, Recommendation Engines, Fraud Detection, Genetics Research and Medical Imaging
+
+4️⃣ ML Pipeline (Imortant - Rathh lo isko)
+Business Problem
+↓
+Data Collection
+↓
+EDA (tumhara strong area)
+↓
+Feature Selection
+↓
+Train/Test Split
+↓
+Model Training
+↓
+Evaluation
+↓
+Deployment (concept)
+
+❓ Why split data?
+    - Model ko unseen data pe test karna
+    - Real-world simulation
+
+5️⃣ ML WORKFLOW (YAAD RAKHO — HEART OF ML ❤️)
+1. Data collect
+2. Data clean
+3. EDA
+4. Train model
+5. Test model
+6. Predict
+7. Improve
+
+
+6️⃣ FEATURES & LABELS (MOST IMPORTANT CONCEPT 🔥)
+🟢 Feature = Input (X)
+🔵 Label = Output (y)
+
+Example: House Price
+Size (sqft)	Rooms	Price
+1000	2	50 lakh
+Features (X): Size, Rooms
+Label (y): Price
+
+Libraries that are must for ML
+    - NumPy
+    - Pandas
+    - Scikit-learn
+    - Matplotlib
+
+

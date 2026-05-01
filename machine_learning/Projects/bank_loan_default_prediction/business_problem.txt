@@ -1,0 +1,18 @@
+#Bank Loan Default Prediction (REAL WORLD ML)
+
+“Humein pehle hi predict karna hai
+kaunsa customer loan default karega
+taake bank ka loss kam ho.”
+
+1 → Customer will DEFAULT
+0 → Customer will NOT default.
+
+🧠 COMPANY EXPECTATION (IMPORTANT)
+
+Company tumse ye expect karti hai:
+    CSV se data load karo
+    Missing values handle karo
+    Duplicate data clean karo
+    Decisions justify karo (kyun mean/median?)
+    Model compare karo
+    Risk samjhao (FP vs FN)

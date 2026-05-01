@@ -1,0 +1,1 @@
+print(np.ones((2, 3)))

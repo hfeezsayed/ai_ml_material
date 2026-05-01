@@ -1,0 +1,24 @@
+**\_\_\_\_**Client Wants**\*\***\_\_\_**\*\***
+
+1. Which project is most sell?
+2. which city is performing better?
+3. What is the impact of Pricing?
+
+\***\*\_\*\***Our Task**\*\*\*\***\_**\*\*\*\***
+
+- Understand the data
+- Data cleaning
+- Data Analyzing
+- Visualization
+- GIves insight (Most Important)
+
+\***\*\_\*\***First we need to write the question - EDA Mindset **\*\*\*\***\_\_\_**\*\*\*\***
+1️⃣ Product-wise total sales (Quantity)
+2️⃣ City-wise total sales
+3️⃣ Product-wise average price
+4️⃣ City + Product performance
+
+\***\*\_\_\_\*\***project explanation**\*\***\*\***\*\***\_\_\_**\*\***\*\***\*\***
+I performed exploratory data analysis on sales data using Pandas and Matplotlib.
+I analyzed product-wise and city-wise performance, identified high-volume products,
+and derived actionable business insights through visualizations.
